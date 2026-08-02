@@ -1,0 +1,4 @@
+node_modules/
+data/
+tests/test-expenses.json
+tests/store-persist-test.json
